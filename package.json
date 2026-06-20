@@ -1,0 +1,15 @@
+{
+  "name": "dracula-vs-van-helsing",
+  "version": "1.0.0",
+  "description": "Two-player offline-style card game, connected via WebSocket relay",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
